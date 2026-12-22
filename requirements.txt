@@ -1,0 +1,2 @@
+# AutoShield currently uses Python standard-library modules only.
+# No third-party packages are required for the current implementation.
